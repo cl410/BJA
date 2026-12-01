@@ -1141,7 +1141,6 @@
 /* YOUTUBE */
 
 
-
   @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Oswald:wght@600;700&display=swap');
   
 /* Contenedor principal */
@@ -1454,7 +1453,7 @@
   padding: 0 20px 20px;
 }
 
-/* Hover grisáceo en todo el bloque del video */
+/* Hover del video */
 .yt-card {
   padding: 6px;
   margin: -6px;
