@@ -1,6 +1,6 @@
 /* FIRMA */
 
-.jens-border {
+.jenso-border {
   width: 315px;
   height: 195px;
   margin: auto;
@@ -9,7 +9,7 @@
   outline: 1px solid #C1CDDD;
 }
 
-.jens-img {
+.jenso-img {
   width: 300px;
   height: 180px;
   background: url(IMAGEN);
@@ -17,14 +17,14 @@
   margin-left: 0px;
 }
 
-.jens-blue {
+.jenso-blue {
   width: 300px;
   height: 180px;
   position: absolute;
   top: 0px;
 }
 
-.jens-quo1 {
+.jenso-quo1 {
   width: 150px;
   padding-left: 17px;
   padding-top: 40px;
@@ -40,7 +40,7 @@
   line-height: 90%;
 }
 
-.jens-quo2 {
+.jenso-quo2 {
   width: 90px;
   padding-left: 17px;
   padding-top: 5px;
