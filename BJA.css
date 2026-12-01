@@ -1141,6 +1141,7 @@
 /* YOUTUBE */
 
 
+
   @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Oswald:wght@600;700&display=swap');
   
 /* Contenedor principal */
@@ -1282,7 +1283,7 @@
 }
 
 .yt-bio {
-  font-size: 12.5px;
+  font-size: 13px;
   color: #ccc;
   margin: 0 0 10px;
   max-width: 400px;
@@ -1453,7 +1454,7 @@
   padding: 0 20px 20px;
 }
 
-/* Hover del video */
+/* Hover grisáceo en todo el bloque del video */
 .yt-card {
   padding: 6px;
   margin: -6px;
@@ -1553,3 +1554,4 @@
   font-size: 11px;
   color: #aaa;
 }
+  
